@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prayer Times - Islamic Timings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="mosque-icon">🕌</div>
+      <h1>Prayer Times</h1>
+      <p class="subtitle">Find accurate prayer times for any location</p>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="locationInput" placeholder="Enter city or country (e.g., Karachi, Dubai)">
+      <button onclick="getPrayerTimes()">Search</button>
+    </div>
+
+    <div class="loading" id="loading">Loading prayer times</div>
+    <div class="error" id="error"></div>
+
+    <div class="result" id="result">
+      <div class="location-info">
+        <h2 id="locationName"></h2>
+        <p id="locationDetails"></p>
+      </div>
+
+      <div class="timings-grid" id="timingsGrid"></div>
+
+      <div class="date-info">
+        <div class="gregorian-date" id="gregorianDate"></div>
+        <div class="hijri-date" id="hijriDate"></div>
+      </div>
+    </div>
+  </div>
+
+<script src="app.js"></script>
+</body>
+
+</html>
